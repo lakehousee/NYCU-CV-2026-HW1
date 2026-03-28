@@ -3,8 +3,8 @@ Image classification using ResNet101 with PyTorch - NYCU Visual Recognition HW1 
 
 # NYCU Computer Vision 2026 HW1
 
-- Student ID: DEINE_ID
-- Name: DEIN_NAME
+- Student ID: 114550826
+- Name: Jakob Cleve
 
 ## Introduction
 
