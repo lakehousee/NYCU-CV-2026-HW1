@@ -30,4 +30,5 @@ python inference.py
 ```
 
 ## Performance Snapshot
+<img width="1920" height="5860" alt="image" src="https://github.com/user-attachments/assets/502921be-e48c-4851-9168-a2641a535a72" />
 
